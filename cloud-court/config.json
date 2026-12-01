@@ -1,0 +1,17 @@
+{
+ "inter_min_stage": 3,
+ "inter_gap_s": 120,
+ "inter_every_rounds": 1,
+ "inter_daily_cap": 10,
+ "session_grace_s": 60,
+ "inter_retry_every": 3,
+ "inter_retry_min_level": 3,
+ "ad_fail_cooldown_s": 30,
+ "rv_daily_cap": 30,
+ "rv_land_cards_cap": 10,
+ "rv_shop_item_cap": 10,
+ "rv_silver_cap": 10,
+ "rv_upgrade_all_cap": 10,
+ "rv_bonus_hero_cap": 10,
+ "review_first_level": 2
+}
